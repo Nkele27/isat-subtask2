@@ -49,6 +49,8 @@ int main() {
             cout << "Enter a decimal number: ";
             cin >> num;
             cout << "Binary representation: " << decimalToBinary(num) << endl;
+            //simple extra touch 
+            cout << "conversion complete"<<endl
         }
         else if (choice == 2) {
             string binaryStr;
