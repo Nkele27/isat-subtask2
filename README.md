@@ -14,9 +14,10 @@ int binaryToDecimal(string binaryStr) {
 
 // Function 3: Decimal to Hexadecimal
 string decimalToHexadecimal(int num) {
-    char hexStr[20];
-    sprintf(hexStr, "%X", num);
-    return string(hexStr);
+ stringstream ss;
+    ss << std::hex << num;
+    return ss.str();
+
 }
 
 // Function 4: Hexadecimal to Decimal
