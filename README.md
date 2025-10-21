@@ -34,6 +34,7 @@ void demo() {
 
 int main() {
     int choice;
+    cout<<"=== welcome to the number convertertool=="<<endl;
     while (true) {
         cout << "\nConversion Menu:\n";
         cout << "1. Convert Decimal to Binary\n";
